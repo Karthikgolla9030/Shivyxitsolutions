@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { MainLayout } from '../components/layout/MainLayout';
 import { NotFound } from '../components/common/NotFound';
+import { ScrollToTop } from '../components/common/ScrollToTop';
 import { HomePage } from '../pages/Home/HomePage';
 import { ServicesPage } from '../pages/Services/ServicesPage';
 import { ServiceDetailPage } from '../pages/Services/ServiceDetailPage';
@@ -17,6 +18,7 @@ import { TermsOfUsePage } from '../pages/TermsOfUse/TermsOfUsePage';
 export function AppRouter() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <MainLayout>
         <Routes>
           <Route path="/" element={<HomePage />} />
