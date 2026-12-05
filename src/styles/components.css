@@ -1,0 +1,97 @@
+@keyframes headerEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes dropdownEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes drawerEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes viewFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0.92;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@layer components {
+  .animate-header-enter {
+    animation: headerEnter 260ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
+
+  .animate-dropdown-enter {
+    animation: dropdownEnter 150ms ease-out both;
+  }
+
+  .animate-drawer-enter {
+    animation: drawerEnter 200ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
+
+  .animate-view-enter {
+    animation: viewFadeIn 220ms cubic-bezier(0.2, 0, 0, 1) both;
+  }
+
+  .animate-page-enter {
+    animation: pageEnter 180ms ease-out both;
+  }
+
+  .card-corporate {
+    @apply bg-light-surface border border-border-subtle rounded-lg transition-colors duration-state-change ease-state-change;
+  }
+
+  .card-corporate-interactive {
+    @apply bg-light-surface border border-border-subtle rounded-lg hover:border-brand-blue transition-[border-color,transform,box-shadow] duration-state-change ease-state-change;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .card-corporate-interactive:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px -14px rgba(21, 36, 59, 0.16);
+    }
+  }
+
+  .form-input-corporate {
+    @apply w-full px-gutter-md py-2.5 rounded border border-border-subtle bg-light-surface text-corporate-navy font-body text-body-sm lg:text-body-md placeholder:text-light-outline transition-[border-color,box-shadow] duration-state-change ease-state-change focus:border-brand-blue focus:ring-2 focus:ring-ice-container focus:outline-none;
+  }
+
+  .form-input-error {
+    @apply border-light-error focus:border-light-error;
+  }
+}

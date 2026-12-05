@@ -1,0 +1,42 @@
+/* Responsive safeguards preventing horizontal overflow across narrow mobile viewports */
+html,
+body,
+#root {
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+/* Ensure touch-friendly interactive targets on small screens */
+@media (max-width: 1023px) {
+  .mobile-touch-link {
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
+
+/* Respect reduced-motion system preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .animate-header-enter,
+  .animate-dropdown-enter,
+  .animate-drawer-enter,
+  .animate-view-enter,
+  .animate-page-enter {
+    animation: none !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

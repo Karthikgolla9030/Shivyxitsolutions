@@ -1,0 +1,31 @@
+:root {
+  /* Brand & Surface Palette */
+  --color-brand-blue: #1683D8;
+  --color-ice-surface: #EAF5FC;
+  --color-ice-container: #DCEFFA;
+  --color-corporate-navy: #15243B;
+  --color-slate-body: #465366;
+  --color-border-subtle: #E5EAF0;
+  --color-footer-navy: #102B45;
+  --color-on-footer: #FFFFFF;
+  --color-primary: #005FA0;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #446082;
+  --color-error: #BA1A1A;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+  --color-success: #15803D;
+  --color-warning: #B45309;
+  --color-outline: #707883;
+
+  /* Typography */
+  --font-display: 'Wix Madefor Display', sans-serif;
+  --font-body: 'Instrument Sans', sans-serif;
+  --font-mono: 'Source Code Pro', monospace;
+
+  /* Motion */
+  --duration-state-change: 150ms;
+  --duration-surface-enter: 200ms;
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.2, 0, 0, 1);
+}
